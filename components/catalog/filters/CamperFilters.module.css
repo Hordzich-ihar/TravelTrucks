@@ -1,0 +1,114 @@
+.filters {
+  border-radius: 20px;
+  background: var(--color-surface);
+  padding: 24px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--color-secondary);
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 40px;
+}
+
+.location {
+  color: var(--color-secondary);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.inputWrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 312px;
+  height: 56px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--color-white);
+  padding: 18px 20px;
+}
+
+.inputWrap svg {
+  width: 20px;
+  height: 20px;
+  color: var(--color-secondary);
+}
+
+.field input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--color-text);
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.field input::placeholder {
+  color: var(--color-secondary);
+  opacity: 1;
+}
+
+.title {
+  font-size: 20px;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.group p {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-secondary);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.option {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.option input[type='radio'] {
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+  border: 1px solid var(--color-muted);
+  border-radius: 50%;
+  background: var(--color-white);
+}
+
+.option input[type='radio']:checked {
+  border: 12px solid var(--color-accent);
+}
+
+.option input[type='radio']:focus-visible {
+  outline: 3px solid var(--color-star);
+  outline-offset: 2px;
+}
+
+.option svg,
+.group p svg {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 auto;
+}
+
+.searchButton {
+  margin-bottom: 16px;
+}

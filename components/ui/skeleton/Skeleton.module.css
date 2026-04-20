@@ -1,0 +1,35 @@
+.skeleton {
+  display: block;
+  background: linear-gradient(
+    90deg,
+    var(--color-header) 0%,
+    var(--color-accent) 34%,
+    var(--color-accent-hover) 50%,
+    var(--color-accent) 66%,
+    var(--color-header) 100%
+  );
+  background-size: 300% 100%;
+  animation:
+    skeletonReveal 320ms ease-out,
+    skeletonShimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes skeletonShimmer {
+  0% {
+    background-position: 150% 0;
+  }
+
+  100% {
+    background-position: -150% 0;
+  }
+}
+
+@keyframes skeletonReveal {
+  0% {
+    opacity: 0.72;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,79 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--color-header);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1440px;
+  height: 72px;
+  margin: 0 auto;
+  padding: 24px 64px;
+  position: relative;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  position: absolute;
+  left: 64px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.link,
+.activeLink {
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.link::after,
+.activeLink::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--color-accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 180ms ease;
+}
+
+.link:hover::after,
+.link:focus-visible::after,
+.activeLink::after {
+  transform: scaleX(1);
+}
+
+.nav:hover .activeLink::after {
+  transform: scaleX(0);
+}
+
+.nav .activeLink:hover::after,
+.nav .activeLink:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.link:focus-visible,
+.activeLink:focus-visible {
+  outline: 2px solid var(--color-star);
+  outline-offset: 4px;
+}
+
+.activeLink {
+  color: var(--color-accent);
+}

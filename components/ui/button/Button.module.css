@@ -1,0 +1,68 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 56px;
+  border-radius: 200px;
+  padding: 16px 32px;
+  border: 1px solid transparent;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  white-space: nowrap;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    outline-color 160ms ease;
+}
+
+.primary {
+  min-width: 173px;
+  border: 0;
+  background: var(--color-accent);
+  color: var(--color-white);
+  padding-right: 60px;
+  padding-left: 60px;
+}
+
+.primary:hover,
+.primary:focus-visible {
+  background: var(--color-accent-hover);
+}
+
+.secondary {
+  min-width: 145px;
+  border-color: var(--color-border);
+  background: var(--color-white);
+}
+
+.secondary:hover,
+.secondary:focus-visible {
+  border-color: var(--color-accent);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.fullWidth.primary {
+  padding-right: 32px;
+  padding-left: 32px;
+}
+
+.button:focus-visible {
+  outline: 3px solid var(--color-star);
+  outline-offset: 3px;
+}
+
+.button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.button svg {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 auto;
+}
